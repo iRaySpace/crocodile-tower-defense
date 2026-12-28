@@ -1,0 +1,10 @@
+target/
+
+# LWJGL unpacks its libraries here if the temp folder is not available.
+.lwjgl/
+hs_err_pid*.log
+
+.idea/
+*.iml
+.vscode/
+.DS_Store
